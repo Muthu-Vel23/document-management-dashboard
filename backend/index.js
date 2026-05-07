@@ -39,3 +39,4 @@ async function start() {
 }
 
 start().catch(console.error);
+// Initialize DB and start server
