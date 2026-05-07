@@ -39,4 +39,4 @@ async function start() {
 }
 
 start().catch(console.error);
-// Initialize DB and start server
+// DocVault Backend - Express + WebSocket + sql.js
